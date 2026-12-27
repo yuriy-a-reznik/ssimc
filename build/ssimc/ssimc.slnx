@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../test_ssimc/test_ssimc.vcxproj" Id="5aa6ac49-b827-4ec2-9f4d-4833120e25e2" />
+  <Project Path="ssimc.vcxproj" Id="80d57525-6d49-4aad-9e39-a2379ac5b539" />
+</Solution>
